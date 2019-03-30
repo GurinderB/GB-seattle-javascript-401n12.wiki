@@ -3,11 +3,7 @@ Traversals ---> Depth First - This is a traversal that traverses the depth (heig
                               Preorder - Root, Left, Right
                               Inorder - Left, Root, Right
                               Postorder - Left, Right, Root
-
-                Breadth First - This traversal iterates through the tree by going through each level of the tree node by 
-                                node
-
-
+Breadth First - This traversal iterates through the tree by going through each level of the tree node by node.
 
 Binary Trees -  are the trees that only contain 2 children.
 
