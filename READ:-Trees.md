@@ -4,7 +4,7 @@ Traversals ---> Depth First - This is a traversal that traverses the depth (heig
                               Inorder - Left, Root, Right
                               Postorder - Left, Right, Root
 
-           ---> Breadth First - This traversal iterates through the tree by going through each level of the tree node by 
+                Breadth First - This traversal iterates through the tree by going through each level of the tree node by 
                                 node
 
 
